@@ -23,6 +23,7 @@ section{padding:clamp(64px,9vw,120px) 0}
 .kick{color:var(--mute);font-size:15px;margin:0 0 14px;font-weight:500}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 22px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 15px Poppins,sans-serif;text-decoration:none;cursor:pointer;transition:.2s}
 .btn.pri{background:var(--ink);color:var(--bg)}
+.ar{width:12px;height:12px;flex:none}
 .btn:hover{background:var(--rose);border-color:var(--rose);color:#fff}
 :focus-visible{outline:2.5px solid var(--rose);outline-offset:3px}
 .tag{font-size:13px;padding:3px 11px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--mute)}
@@ -340,13 +341,13 @@ function render(){
  <h3>${x.t}<small>${x.s}</small></h3><p>${x.p}</p>
  ${x.b.length?`<ul>${x.b.map(b=>`<li>${b}</li>`).join('')}</ul>`:''}
  <div class="tags">${x.tg.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
- <div class="links">${x.cs?`<button class="btn pri" data-cs="${x.id}">Case study</button>`:''}${x.live?`<a class="btn" href="${x.live}" target="_blank" rel="noopener">Live ↗</a>`:''}${x.gh?`<a class="btn" href="${x.gh}" target="_blank" rel="noopener">GitHub ↗</a>`:''}</div></article>`).join('');
+ <div class="links">${x.cs?`<button class="btn pri" data-cs="${x.id}">Case study</button>`:''}${x.live?`<a class="btn" href="${x.live}" target="_blank" rel="noopener">Live<svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.5 3H9v4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`:''}${x.gh?`<a class="btn" href="${x.gh}" target="_blank" rel="noopener">GitHub<svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.5 3H9v4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`:''}</div></article>`).join('');
 }
 render();
 fEl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.f;fEl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x==b));render()});
 
 const cs=$("cs");
-function openCS(id){const x=P.find(p=>p.id==id);$("csK").textContent="Case study · "+x.d;$("csT").textContent=x.t;$("csB").innerHTML=CS[id]+`<div class="links" style="margin-top:22px">${x.live?`<a class="btn pri" href="${x.live}" target="_blank" rel="noopener">Open live app ↗</a>`:''}${x.gh?`<a class="btn" href="${x.gh}" target="_blank" rel="noopener">GitHub ↗</a>`:''}</div>`;cs.showModal();cs.scrollTop=0}
+function openCS(id){const x=P.find(p=>p.id==id);$("csK").textContent="Case study · "+x.d;$("csT").textContent=x.t;$("csB").innerHTML=CS[id]+`<div class="links" style="margin-top:22px">${x.live?`<a class="btn pri" href="${x.live}" target="_blank" rel="noopener">Open live app<svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.5 3H9v4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`:''}${x.gh?`<a class="btn" href="${x.gh}" target="_blank" rel="noopener">GitHub<svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.5 3H9v4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`:''}</div>`;cs.showModal();cs.scrollTop=0}
 gEl.addEventListener("click",e=>{const b=e.target.closest("[data-cs]");if(b)openCS(b.dataset.cs)});
 $("csX").addEventListener("click",()=>cs.close());
 cs.addEventListener("click",e=>{if(e.target==cs)cs.close()});
