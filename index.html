@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prabhleen Kaur - Portfolio</title>
+<meta name="claude:search" content="A personal portfolio for a Gen AI developer who also designs and builds interfaces. Visitors see her photo in an arched frame, browse filterable project cards, open case studies, read experience, skills and certifications, and find contact links. Soft blush and wine palette with rose accents, playful sticker labels and an animated RAG pipeline demo.">
+<meta name="description" content="Prabhleen Kaur - Gen AI developer who designs what she builds. LLM apps, RAG and polished interfaces, built and deployed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8e8e6;--card:#fff7f5;--line:#ebc8cb;--ink:#3a1226;--mute:#7d5a66;--rose:#e0457b;--butter:#ffd36e;--wine:#2b0d1c;--serif:"Gloock",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(36px,5vw,54px)}
+em{font-style:normal;color:var(--rose)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(64px,9vw,120px) 0}
+.kick{color:var(--mute);font-size:15px;margin:0 0 14px;font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 22px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 15px Poppins,sans-serif;text-decoration:none;cursor:pointer;transition:.2s}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--rose);border-color:var(--rose);color:#fff}
+:focus-visible{outline:2.5px solid var(--rose);outline-offset:3px}
+.tag{font-size:13px;padding:3px 11px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:#f8e8e6e8;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;height:66px}
+.logo{font:26px var(--serif);text-decoration:none}
+.logo i{color:var(--rose)}
+nav{display:flex;gap:24px;margin-left:auto}
+nav a{text-decoration:none;color:var(--mute);font-size:15px;font-weight:500}nav a:hover{color:var(--rose)}
+.kbtn{min-height:36px;padding:0 12px;font-size:13px;font-weight:500;border-color:var(--line);color:var(--mute)}
+kbd{font:inherit;border:1px solid var(--line);border-radius:5px;padding:0 5px;background:#fff}
+@media(max-width:820px){nav{display:none}.kbtn{margin-left:auto}}
+</style>
+<header><div class="wrap">
+  <a class="logo" href="#top">Prabhleen<i>.</i></a>
+  <nav><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <button class="btn kbtn" id="openK" aria-label="Open quick jump">Jump to <kbd>Ctrl K</kbd></button>
+</div></header>
+
+<style>
+.hero{padding:clamp(40px,6vw,80px) 0 clamp(64px,8vw,110px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.role-pill{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 16px 6px 8px;font-weight:600;font-size:15px;margin-bottom:22px}
+.role-pill b{white-space:nowrap;flex:none;background:var(--rose);color:#fff;border-radius:999px;padding:2px 10px;font-size:13px}
+.hero h1{font-size:clamp(60px,9.5vw,128px);letter-spacing:-.02em;font-weight:400}
+.hero h1 em{font-weight:400;color:var(--ink)}
+.hero p.lead{font-size:clamp(17px,1.7vw,20px);max-width:32em;margin:26px 0 34px;color:#5a3442}
+.hero p.lead b{color:var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.pic{position:relative;max-width:380px;width:100%;justify-self:center}
+.arch{aspect-ratio:4/5;border-radius:999px 999px 32px 32px;overflow:hidden;background:var(--rose);border:6px solid #fff;box-shadow:0 30px 60px -30px #3a122666}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+.badge{position:absolute;left:-34px;bottom:56px;width:132px;height:132px;border-radius:50%;background:var(--butter);display:grid;place-items:center;box-shadow:0 14px 30px -16px #3a122680}
+.badge svg{position:absolute;inset:0;animation:spin 18s linear infinite}
+.badge span{font:30px var(--serif);color:var(--ink)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stk{position:absolute;z-index:3;border:1.5px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px;color:var(--ink);box-shadow:3px 3px 0 var(--ink);white-space:nowrap;transform:rotate(var(--r));animation:float var(--d,4s) ease-in-out infinite alternate}
+@keyframes float{to{transform:rotate(var(--r)) translateY(-10px)}}
+.s1{top:20%;right:-100px;--r:6deg;--d:3.6s;background:#ffc8dd}
+.s2{top:38%;right:-122px;--r:-5deg;--d:4.4s;background:#cfe6ff}
+.s3{top:56%;right:-130px;--r:4deg;--d:3.9s;background:#dcd0ff}
+.s4{top:20%;left:-108px;--r:-6deg;--d:4.2s;background:#fff3b0}
+.s5{top:38%;left:-96px;--r:5deg;--d:3.7s;background:#c5f2e4}
+.s6{top:56%;left:-150px;--r:-4deg;--d:4.1s;background:#ffdcc2}
+.note{position:absolute;z-index:2;left:-24%;top:3%;font:600 clamp(26px,2.8vw,32px)/1 Caveat,cursive;color:var(--ink);white-space:nowrap}
+.curl{position:absolute;z-index:2;left:9%;top:9%;width:17%;height:auto;overflow:visible}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.pic{max-width:340px;margin-top:64px}.note{left:-4%;top:-9%}.curl{top:-1%;left:30%;width:15%}.badge{bottom:24px}.badge{left:-14px;width:112px;height:112px}}
+@media(min-width:601px) and (max-width:900px){.s1{right:-150px}.s2{right:-170px}.s3{right:-155px}.s4{left:-160px}.s5{left:-140px}.s6{left:-160px}}
+@media(max-width:600px){.role-pill{font-size:13px}.s1,.s2,.s3{right:-8px}.s4,.s5,.s6{left:-8px}}
+</style>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <div class="role-pill"><b>Gen AI Developer</b>who designs what she builds</div>
+    <h1>Prabhleen <em>Kaur</em></h1>
+    <p class="lead">I build <b>AI products people actually enjoy using</b> - the LLM and RAG brains underneath, and the clean, beautiful interface on top. Every project here is <b>live and deployed</b>.</p>
+    <div class="cta"><a class="btn pri" href="#work">See my work</a><a class="btn" href="resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></div>
+  </div>
+  <div class="pic">
+    <div class="arch"><img src="me.jpg" alt="Prabhleen Kaur smiling, wearing a black blazer"></div>
+    <div class="badge" aria-hidden="true"><svg viewBox="0 0 132 132"><defs><path id="c" d="M66,66 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs><text font-family="Poppins" font-weight="600" font-size="12" letter-spacing="2" fill="#3a1226"><textPath href="#c">GEN AI · RAG · LLM APPS · UI · </textPath></text></svg><span>PK</span></div>
+    <span class="note" aria-hidden="true">Hi, I'm Prabh!</span>
+    <svg class="curl" viewBox="0 0 86 108" fill="none" stroke="#3a1226" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-dasharray="0.5 5.5" d="M2 3 C 34 0, 46 24, 44 52 C 43 62, 35 64, 36 56 C 37 48, 56 46, 66 55 C 75 64, 78 80, 77 99"/><path d="M70 91 L77 100 L84 91"/></svg>
+    <span class="stk s1">LLMs</span>
+    <span class="stk s2">RAG pipelines</span>
+    <span class="stk s3">Pretty UIs ✦</span>
+    <span class="stk s4">Gen AI ✦</span>
+    <span class="stk s5">React</span>
+    <span class="stk s6">AI agents</span>
+  </div>
+</div></section>
+
+<style>
+.about{background:var(--card);border-block:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.about p{color:#5a3442;margin:0 0 16px;max-width:36em}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:30px}
+.stats div{border-top:2px solid var(--ink);padding-top:10px;font-size:14px;color:var(--mute)}
+.stats b{display:block;font:400 clamp(38px,4.6vw,52px)/1 var(--serif);color:var(--ink)}
+.stats div:first-child b{color:var(--rose)}
+.fig{background:var(--wine);color:#f8e8e6;border-radius:28px;padding:clamp(20px,2.6vw,30px);margin:0}
+.fig .q{background:#ffffff10;border-radius:16px;padding:12px 14px;font-size:15px}
+.fig .q span,.ans span{color:#d9a9b8;font-size:13px;display:block}
+.pipe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:16px 0}
+.st{border:1px solid #ffffff26;border-radius:14px;padding:12px 8px;text-align:center;font-size:13px;color:#d9a9b8;transition:.35s}
+.st b{display:block;font:400 20px var(--serif);color:#fff;margin-bottom:2px}
+.st.on{background:var(--rose);border-color:var(--rose);color:#fff;transform:translateY(-3px)}
+.ans{min-height:110px;border-radius:16px;padding:14px;background:var(--butter);color:var(--ink);font-size:15px}
+.ans span{color:#7a5a20}
+.cap{font:italic 14px Poppins,sans-serif;color:#d9a9b8;margin:14px 0 0}
+.about .wrap.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:56px}
+.pil{border-radius:24px;padding:26px;background:var(--bg);border:1px solid var(--line)}
+.pil:nth-child(2){background:var(--rose);color:#fff;border-color:var(--rose)}.pil:nth-child(2) em{color:var(--butter)}.pil:nth-child(2) p{color:#ffe6ee}
+.pil:nth-child(3){background:var(--butter);border-color:var(--butter)}
+.pil h3{font-size:30px;margin-bottom:8px}.pil p{font-size:15px;margin:0;color:var(--mute)}
+@media(max-width:900px){.about .wrap,.about .wrap.pillars{grid-template-columns:1fr}}
+@media(max-width:520px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="about" id="about"><div class="wrap">
+  <div>
+    <p class="kick">About me</p>
+    <h2>The AI should be smart. The app should feel <em>lovely.</em></h2>
+    <p style="margin-top:24px">I'm a third-year Computer Science student at SRM Institute of Science and Technology, Kattankulathur. I love maths, which is why retrieval and LLMs pulled me in - and I love design, which is why I can't ship an AI tool with an ugly interface.</p>
+    <p>In my projects the model handles what code can't, like reading messy language, and plain, testable code handles everything that has to be right every time.</p>
+    <div class="stats">
+      <div><b>8.86</b>CGPA after 4th semester</div>
+      <div><b>8</b>projects built</div>
+      <div><b>6</b>apps live online</div>
+      <div><b>3</b>industry job simulations</div>
+    </div>
+  </div>
+  <figure class="fig" aria-label="Animated demo of a retrieval-augmented generation pipeline">
+    <div class="q"><span>Question about a video</span><div id="qText"></div></div>
+    <div class="pipe" id="pipe">
+      <div class="st"><b>Transcript</b>pulled</div>
+      <div class="st"><b>Chunks</b>split</div>
+      <div class="st"><b>ChromaDB</b>retrieved</div>
+      <div class="st"><b>LLM</b>answered</div>
+    </div>
+    <div class="ans"><span>Grounded answer</span><div id="aText"></div></div>
+    <figcaption class="cap">How RAG Video Analyzer answers a question (illustrative demo).</figcaption>
+  </figure>
+</div>
+<div class="wrap pillars">
+  <div class="pil"><h3>Gen AI &amp; <em>RAG</em></h3><p>Retrieval pipelines, prompt design, LLM guardrails, voice with Whisper, Groq and Gemini APIs.</p></div>
+  <div class="pil"><h3>Interfaces people <em>love</em></h3><p>React and Next.js frontends that are clean, fast and accessible - TokenTrim scores 100 on Lighthouse accessibility.</p></div>
+  <div class="pil"><h3>Shipped end to <em>end</em></h3><p>FastAPI backends, PostgreSQL, WebSockets and auth, deployed live on Vercel, Render and Streamlit Cloud.</p></div>
+</div></section>
+
+<style>
+.whead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:36px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--mute);font:600 14px Poppins,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(22px,2.6vw,32px);display:flex;flex-direction:column;gap:14px;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 40px -28px #3a122680;border-color:var(--rose)}
+.card.big{grid-column:span 2}
+.card.feat{background:#e9defc;border-color:#e9defc}
+.card.feat:hover{border-color:var(--rose)}
+.card.feat p{color:var(--ink)}.card.feat ul,.card.feat .top,.card.feat h3 small{color:#6a4f7a}
+.fl{background:var(--rose);color:#fff;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:600}
+.card .top{display:flex;justify-content:space-between;gap:12px;color:var(--mute);font-size:14px;font-weight:500}
+.card h3{font-size:clamp(32px,3.6vw,44px)}
+.card h3 small{display:block;font:500 15px Poppins,sans-serif;color:var(--mute);margin-top:6px}
+.card p{margin:0;color:#5a3442}
+.card ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.card ul li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
+.links a,.links button{min-height:40px;padding:0 16px;font-size:14px}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.card.big{grid-column:auto}}
+</style>
+<section id="work"><div class="wrap">
+  <div class="whead">
+    <div><p class="kick">Selected work</p><h2>Things I've <em>shipped.</em></h2></div>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+#experience{background:var(--wine);color:#f8e8e6}
+#experience .kick{color:#d9a9b8}#experience em{color:var(--butter)}
+.xp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(32px,5vw,72px)}
+.role{border-top:1px solid #ffffff22;padding:22px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px}
+.role:first-child{border-top:0;padding-top:0}
+.role h3{font-size:clamp(26px,3vw,36px)}
+.role .when{color:#d9a9b8;font-size:14px;white-space:nowrap}
+.role .org{color:#ff8fb3;font-weight:600;font-size:15px}
+.role p{grid-column:1/-1;margin:8px 0 0;color:#f0d6dc}
+@media(max-width:820px){.xp{grid-template-columns:1fr}}
+</style>
+<section id="experience"><div class="wrap xp">
+  <div><p class="kick">Experience</p><h2>Leading, not just <em>building.</em></h2></div>
+  <div id="roles"></div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.skc{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px}
+.skc h3{font-size:26px;margin-bottom:12px}
+.edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.edu .skc p{margin:0;color:var(--mute);font-size:15px}
+.edu .skc b{font:400 26px/1.15 var(--serif);color:var(--ink);display:block;margin-bottom:6px}
+.certs{list-style:none;margin:0;padding:0}
+.certs li{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.certs li:first-child{border-top:0;padding-top:0}
+.certs span{color:var(--mute);white-space:nowrap}
+@media(max-width:900px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}.edu{grid-template-columns:1fr}}
+@media(max-width:560px){.sk{grid-template-columns:1fr}.certs li{flex-direction:column;gap:0}}
+</style>
+<section id="skills"><div class="wrap">
+  <p class="kick">Skills &amp; background</p><h2>My <em>toolkit.</em></h2>
+  <div class="sk" id="skills-grid"></div>
+  <div class="edu">
+    <div class="skc"><h3>Education</h3><b>B.Tech, Computer Science and Engineering</b><p>SRM Institute of Science and Technology, Kattankulathur · 2024 – 2028<br>CGPA 8.86 after 4th semester</p></div>
+    <div class="skc"><h3>Certifications</h3><ul class="certs" id="certs"></ul></div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--rose);color:#fff;text-align:center}
+.contact .kick{color:#ffe0ea}
+.contact h2{font-size:clamp(46px,8vw,100px)}.contact h2 em{color:var(--butter)}
+.contact p{color:#ffe6ee;max-width:32em;margin:20px auto 30px;font-size:18px}
+.mail{font:clamp(24px,3.6vw,40px) var(--serif);color:#fff;text-decoration:none;overflow-wrap:anywhere;border-bottom:2px solid var(--butter)}
+.contact .cta{justify-content:center;margin-top:30px}
+.contact .btn{border-color:#fff;color:#fff}.contact .btn:hover{background:#fff;color:var(--rose)}
+footer{background:var(--wine);color:#d9a9b8;padding:26px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+<section class="contact" id="contact"><div class="wrap">
+  <p class="kick">Contact</p>
+  <h2>Let's build something <em>lovely.</em></h2>
+  <p>Got a role, a project or an idea? Drop me an email.</p>
+  <a class="mail" href="mailto:prabhkaur1811@gmail.com">prabhkaur1811@gmail.com</a>
+  <div class="cta">
+    <button class="btn" id="copyMail">Copy email</button>
+    <a class="btn" href="https://www.linkedin.com/in/prabhkaur18" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/Prabhkaur18" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Prabhleen Kaur</span></div></footer>
+
+<style>
+dialog{border:0;border-radius:28px;background:var(--card);color:var(--ink);padding:0;width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 32px);box-shadow:0 40px 80px -30px #2b0d1c99}
+dialog::backdrop{background:#2b0d1c99;backdrop-filter:blur(4px)}
+.dhead{position:sticky;top:0;background:var(--card);display:flex;justify-content:space-between;align-items:start;gap:16px;padding:24px 26px 14px;border-bottom:1px solid var(--line)}
+.dhead h3{font-size:clamp(34px,4vw,46px)}
+.x{width:44px;height:44px;flex:none;border-radius:50%;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font-size:18px;cursor:pointer}
+.dbody{padding:8px 26px 28px}
+.dbody h4{font:400 24px var(--serif);margin:22px 0 6px;color:var(--rose)}
+.dbody p,.dbody li{color:#5a3442}.dbody ul{padding-left:18px}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.flow span{background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px 10px;font-size:14px}
+.flow i{color:var(--rose);font-style:normal}
+#kd{width:min(560px,calc(100vw - 24px));margin-top:12vh}
+#kq{width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);font:16px Poppins,sans-serif;padding:18px 20px;outline:none}
+#kl{list-style:none;margin:0;padding:8px;max-height:50vh;overflow:auto}
+#kl li{padding:11px 12px;border-radius:12px;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+#kl li span{color:var(--mute);font-size:13px}
+#kl li.sel{background:var(--bg)}
+.khint{padding:10px 20px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:600;font-size:14px;transition:.3s;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<dialog id="cs" aria-labelledby="csT"><div class="dhead"><div><p class="kick" id="csK" style="margin:0 0 6px"></p><h3 id="csT"></h3></div><button class="x" id="csX" aria-label="Close case study">✕</button></div><div class="dbody" id="csB"></div></dialog>
+<dialog id="kd" aria-label="Quick jump"><input id="kq" placeholder="Jump to a section or project…" autocomplete="off"><ul id="kl"></ul><div class="khint">↑ ↓ to move · Enter to open · Esc to close</div></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const P=[
+{id:"tokentrim",feat:1,t:"TokenTrim",s:"LLM API cost optimizer",d:"Dec 2026",c:["ai","fs"],big:1,
+ p:"A free, no-login web tool that shows teams how much they're overpaying for LLM APIs. Describe workloads in plain English and get the cheapest models that still meet your quality bar, plus the caching and batch discounts you're missing.",
+ b:["Compares 25 models across 6 providers with deterministic, tested code - the LLM only fills in the form","Shareable public reports with preview images, and emailed reports","Lighthouse mobile: Performance 91 · Accessibility 100 · Best Practices 100; 40 automated tests in CI"],
+ tg:["Next.js","TypeScript","Gemini","Supabase","Resend","Vercel"],live:"https://tokentrim-pink.vercel.app",gh:"https://github.com/Prabhkaur18/TokenTrim",cs:1},
+{id:"nyaymitra",t:"NyayMitra",s:"Legal consultation platform",d:"Dec 2026",c:["fs","ai"],big:1,
+ p:"An “Astrotalk for lawyers”: users search lawyers by legal category, book consultations and chat with them live. Tagline: Sach ka saathi.",
+ b:["Real-time user–lawyer chat over WebSockets, messages stored in PostgreSQL","“Disha”, an LLM legal guide that streams answers (Groq, Server-Sent Events) and refuses specifics like deadlines, fees and section numbers","JWT auth with separate user and lawyer roles; deployed on Vercel with Neon Postgres"],
+ tg:["React","FastAPI","SQLAlchemy","PostgreSQL","WebSockets","Groq"],live:"https://nyay-mitra-three.vercel.app",gh:"https://github.com/Prabhkaur18/NyayMitra",cs:1},
+{id:"rag",t:"RAG Video Analyzer",s:"Chat with any video",d:"May 2026",c:["ai","fs"],
+ p:"A RAG chatbot that answers questions about YouTube videos from their transcripts, with Instagram metadata support and side-by-side video comparison.",
+ b:["Chunked transcripts with LangChain, embeddings in ChromaDB, answers from a Groq-hosted LLM","React frontend and FastAPI backend, both deployed on Render"],
+ tg:["React","FastAPI","LangChain","ChromaDB","Groq"],live:"https://rag-video-analyzer-tjzp.onrender.com",gh:"https://github.com/Prabhkaur18/rag-video-analyzer",cs:1},
+{id:"voxai",t:"VoxAI",s:"Voice-controlled AI agent",d:"Apr 2026",c:["ai"],
+ p:"Speak a request and VoxAI transcribes it with Whisper, works out the intent with an LLM and runs the action, such as generating code.",
+ b:["Whisper speech-to-text and gpt-oss-120b intent detection on Groq","Swapped models cleanly when the provider retired the old one"],
+ tg:["Python","Streamlit","Whisper","Groq"],live:"https://voxaii.streamlit.app",gh:"https://github.com/Prabhkaur18/voxai"},
+{id:"spendsense",t:"SpendSense",s:"Cloud & AI cost recommender",d:"Dec 2026",c:["ai"],
+ p:"A recommendation system that reads AWS cost and usage reports, telemetry and AI usage logs, and suggests where a team can cut cloud and AI spend.",
+ b:["Built as an internship take-home: working prototype, 1-page write-up and demo video","Interactive Streamlit dashboard, deployed publicly"],
+ tg:["Python","Streamlit","FinOps"],live:"https://spendsense0.streamlit.app"},
+{id:"coachiq",t:"CoachIQ",s:"Metro crowd management",d:"Dec 2026",c:["fs"],
+ p:"An English/Hindi metro gate screen that recommends the least crowded coach to each passenger, using simulated crowd data.",
+ b:["In a test with 120 simulated passengers, the gap between the fullest and emptiest coach fell from 66 to 52 points"],
+ tg:["React","FastAPI","PostgreSQL"],live:"https://coach-iq-one.vercel.app",gh:"https://github.com/Prabhkaur18/CoachIQ"},
+{id:"closira",t:"Closira",s:"Clinic support agent",d:"Dec 2026",c:["ai"],
+ p:"A Python CLI agent for a fictional clinic that answers only from a written SOP and escalates complaints, medical questions and out-of-scope requests with reason codes.",
+ b:["Tested on five scripted conversations; found and fixed two failure modes through prompt changes"],
+ tg:["Python","Gemini","Prompt engineering"],gh:"https://github.com/Prabhkaur18/closira-ai-workflow"},
+{id:"java",t:"Java Projects",s:"Student management & expense tracker",d:"2025",c:["java"],
+ p:"A console Student Management System with full CRUD and file persistence, and a Swing desktop Expense Tracker with CSV save and load.",
+ b:[],tg:["Java","Swing","OOP"],gh:"https://github.com/Prabhkaur18/Java-Projects"}
+];
+const CS={
+nyaymitra:`<p>Finding the right lawyer in India is slow and intimidating. NyayMitra lets people search lawyers by legal category, chat with one live, and get first-step guidance from an AI assistant without being given risky legal specifics.</p>
+<h4>How it works</h4><div class="flow"><span>User / lawyer sign-up</span><i>→</i><span>JWT roles</span><i>→</i><span>Search &amp; book</span><i>→</i><span>WebSocket chat</span><i>→</i><span>Postgres</span></div>
+<ul><li>Separate sign-up flows for users and lawyers, with role-based access.</li><li>One free first chat per user; a chat ends when either side ends it.</li><li>“Disha” sits as a floating guide; using AI is optional, never forced.</li></ul>
+<h4>Decisions</h4><ul><li><b>Guardrails over cleverness.</b> Disha is prompted to refuse deadlines, fees and section numbers, because a confident wrong answer in law can hurt someone.</li><li><b>Streaming answers</b> over Server-Sent Events so responses feel instant.</li><li><b>Free-tier stack</b> - Vercel and Neon Postgres - so it stays live at zero cost.</li></ul>`,
+tokentrim:`<p>Teams overpay for LLM APIs because comparing 25 models across 6 providers takes time nobody has. TokenTrim turns a plain-English description of a workload into a costed, ranked set of options.</p>
+<h4>How it works</h4><div class="flow"><span>Plain English</span><i>→</i><span>Gemini fills form</span><i>→</i><span>Deterministic calculator</span><i>→</i><span>Report &amp; share link</span></div>
+<h4>Decisions</h4><ul><li><b>The LLM never calculates.</b> It only reads messy language into the form; every price and saving is plain, tested TypeScript that gives the same answer every time.</li><li><b>Rules the model kept breaking live in code.</b> When Gemini kept guessing token counts wrong, per-task defaults moved into code and every guess is marked “Estimated”.</li><li><b>Savings are booked in a fixed order</b> - model switch, routing, caching, batch - so nothing is counted twice.</li><li><b>Prices are conservative,</b> so savings are never overstated.</li></ul>
+<h4>Quality</h4><p>40 tests, lint and type-check run in CI on every push. Lighthouse mobile: 91 performance, 100 accessibility, 100 best practices.</p>`,
+rag:`<p>Long videos hide the one answer you need. RAG Video Analyzer lets you ask a question and get an answer grounded in what was actually said.</p>
+<h4>How it works</h4><div class="flow"><span>Video link</span><i>→</i><span>Transcript</span><i>→</i><span>Chunks</span><i>→</i><span>ChromaDB</span><i>→</i><span>Groq LLM</span><i>→</i><span>Answer</span></div>
+<h4>What I learned</h4><ul><li><b>Chunk size matters.</b> Too big gave vague answers, too small lost context.</li><li><b>Metadata prevents mix-ups.</b> When comparing two videos, tagging each chunk with its source stops answers blending them together.</li><li><b>Shipping is part of the job.</b> Frontend and backend are both deployed and live on Render.</li></ul>`
+};
+const F=[["all","All"],["ai","AI & LLM"],["fs","Full-stack"],["java","Java"]];
+const $=i=>document.getElementById(i);
+const fEl=$("filters"),gEl=$("grid");
+let cur="all";
+fEl.innerHTML=F.map(([k,l])=>`<button data-f="${k}" aria-pressed="${k==cur}">${l}</button>`).join('');
+function render(){
+ gEl.innerHTML=P.filter(x=>cur=="all"||x.c.includes(cur)).map(x=>`<article class="card${x.big&&cur=="all"?" big":""}${x.feat?" feat":""}" id="p-${x.id}">
+ <div class="top"><span>${x.feat?'<span class="fl">Featured</span> ':''}${x.c.map(c=>F.find(f=>f[0]==c)[1]).join(" · ")}</span><span>${x.d}</span></div>
+ <h3>${x.t}<small>${x.s}</small></h3><p>${x.p}</p>
+ ${x.b.length?`<ul>${x.b.map(b=>`<li>${b}</li>`).join('')}</ul>`:''}
+ <div class="tags">${x.tg.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
+ <div class="links">${x.cs?`<button class="btn pri" data-cs="${x.id}">Case study</button>`:''}${x.live?`<a class="btn" href="${x.live}" target="_blank" rel="noopener">Live ↗</a>`:''}${x.gh?`<a class="btn" href="${x.gh}" target="_blank" rel="noopener">GitHub ↗</a>`:''}</div></article>`).join('');
+}
+render();
+fEl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.f;fEl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x==b));render()});
+
+const cs=$("cs");
+function openCS(id){const x=P.find(p=>p.id==id);$("csK").textContent="Case study · "+x.d;$("csT").textContent=x.t;$("csB").innerHTML=CS[id]+`<div class="links" style="margin-top:22px">${x.live?`<a class="btn pri" href="${x.live}" target="_blank" rel="noopener">Open live app ↗</a>`:''}${x.gh?`<a class="btn" href="${x.gh}" target="_blank" rel="noopener">GitHub ↗</a>`:''}</div>`;cs.showModal();cs.scrollTop=0}
+gEl.addEventListener("click",e=>{const b=e.target.closest("[data-cs]");if(b)openCS(b.dataset.cs)});
+$("csX").addEventListener("click",()=>cs.close());
+cs.addEventListener("click",e=>{if(e.target==cs)cs.close()});
+
+const R=[
+{t:"Committee Head",o:"Quality Assurance Committee · Aaruush, SRM",w:"2026",p:"Headed the Quality Assurance Committee of Aaruush, SRM's national-level techno-management fest."},
+{t:"Technology Job Simulation",o:"Deloitte · Forage",w:"Apr 2026",p:"Completed practical technology consulting tasks modelled on Deloitte's work."},
+{t:"GenAI Powered Data Analytics",o:"Tata · Forage",w:"Apr 2026",p:"Used generative AI tools for data analysis tasks in a simulated Tata engagement."},
+{t:"Software Engineering Job Simulation",o:"JPMorgan Chase · Forage",w:"Dec 2025",p:"Worked through software engineering tasks set in JPMorgan Chase's environment."}
+];
+$("roles").innerHTML=R.map(r=>`<div class="role"><h3>${r.t}</h3><span class="when">${r.w}</span><span class="org">${r.o}</span><p>${r.p}</p></div>`).join('');
+
+const S=[["Languages",["Python","JavaScript","TypeScript","Java","SQL","HTML/CSS"]],["AI / ML",["RAG","LangChain","ChromaDB","Groq API","Gemini API","Whisper","Prompt engineering","LLM guardrails"]],["Frontend",["React","Next.js","Vite","Streamlit"]],["Backend",["FastAPI","SQLAlchemy","PostgreSQL","Supabase","WebSockets","JWT","REST APIs"]],["Tools",["Git","GitHub","GitHub Actions","Vercel","Render","Streamlit Cloud"]],["Core CS",["Data Structures","Algorithms","OOP","DBMS"]]];
+$("skills-grid").innerHTML=S.map(([h,l])=>`<div class="skc"><h3>${h}</h3><div class="tags">${l.map(t=>`<span class="tag">${t}</span>`).join('')}</div></div>`).join('');
+const C=[["Software Engineering Job Simulation - JPMorgan Chase","Dec 2025"],["GenAI Powered Data Analytics - Tata","Apr 2026"],["Technology Job Simulation - Deloitte","Apr 2026"],["Programming in Java (71%) - NPTEL","2025"],["Fundamentals of OOP (77%) - NPTEL","2025"],["Learn Java Programming, 61.5 hrs - Udemy","Dec 2026"]];
+$("certs").innerHTML=C.map(([a,b])=>`<li>${a}<span>${b}</span></li>`).join('');
+
+/* hero demo */
+const D=[["What does the speaker say about pricing?","The speaker recommends starting with a free tier, then moving to monthly plans once usage grows (from 04:12)."],["Compare how both videos explain RAG.","Video A focuses on vector search; Video B spends more time on chunking. Both agree retrieval quality matters most."],["Summarise the reel in one line.","A quick tour of three productivity apps, with a tip to batch notifications."]];
+const st=[...document.querySelectorAll("#pipe .st")],qT=$("qText"),aT=$("aText");
+const red=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let di=0;
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+async function type(el,s,sp){el.textContent="";for(const ch of s){el.textContent+=ch;await wait(sp)}}
+async function loop(){
+ if(red){qT.textContent=D[0][0];aT.textContent=D[0][1];st.forEach(s=>s.classList.add("on"));return}
+ for(;;){const [q,a]=D[di++%D.length];aT.textContent="";st.forEach(s=>s.classList.remove("on"));
+  await type(qT,q,32);await wait(300);
+  for(const s of st){s.classList.add("on");await wait(520)}
+  await type(aT,a,18);await wait(2800)}
+}
+loop();
+
+/* command palette */
+const kd=$("kd"),kq=$("kq"),kl=$("kl");
+const K=[["About","Section","#about"],["Work","Section","#work"],["Experience","Section","#experience"],["Skills","Section","#skills"],["Contact","Section","#contact"],...P.map(p=>[p.t,"Project","#p-"+p.id]),["Résumé","PDF","resume.pdf"]];
+let ks=0,kf=K;
+function kr(){kf=K.filter(k=>k[0].toLowerCase().includes(kq.value.toLowerCase()));ks=Math.min(ks,Math.max(kf.length-1,0));kl.innerHTML=kf.map((k,i)=>`<li class="${i==ks?"sel":""}" data-i="${i}">${k[0]}<span>${k[1]}</span></li>`).join('')}
+function kgo(i){const k=kf[i];if(!k)return;kd.close();if(k[2].startsWith("#")){if(k[2].startsWith("#p-")){cur="all";fEl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.f=="all"));render()}document.querySelector(k[2])?.scrollIntoView({behavior:red?"auto":"smooth"})}else window.open(k[2],"_blank")}
+function kopen(){kq.value="";ks=0;kr();kd.showModal();kq.focus()}
+$("openK").addEventListener("click",kopen);
+addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()=="k"){e.preventDefault();kd.open?kd.close():kopen()}});
+kq.addEventListener("input",()=>{ks=0;kr()});
+kq.addEventListener("keydown",e=>{if(e.key=="ArrowDown"){e.preventDefault();ks=Math.min(ks+1,kf.length-1);kr()}else if(e.key=="ArrowUp"){e.preventDefault();ks=Math.max(ks-1,0);kr()}else if(e.key=="Enter"){e.preventDefault();kgo(ks)}});
+kl.addEventListener("click",e=>{const li=e.target.closest("li");if(li)kgo(+li.dataset.i)});
+kd.addEventListener("click",e=>{if(e.target==kd)kd.close()});
+
+/* copy email + clock */
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),1800)};
+$("copyMail").addEventListener("click",async()=>{try{await navigator.clipboard.writeText("prabhkaur1811@gmail.com");toast("Email copied")}catch{toast("prabhkaur1811@gmail.com")}});
+
+}
+</script>
+</body>
+</html>
