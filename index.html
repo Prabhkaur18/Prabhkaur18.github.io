@@ -41,12 +41,13 @@ nav{display:flex;gap:24px;margin-left:auto}
 nav a{text-decoration:none;color:var(--mute);font-size:15px;font-weight:500}nav a:hover{color:var(--rose)}
 .kbtn{min-height:36px;padding:0 12px;font-size:13px;font-weight:500;border-color:var(--line);color:var(--mute)}
 kbd{font:inherit;border:1px solid var(--line);border-radius:5px;padding:0 5px;background:#fff}
-@media(max-width:820px){nav{display:none}.kbtn{margin-left:auto}}
+.kbtn{display:none!important}.kicon{display:none;place-items:center;width:44px;height:44px;margin-left:4px;border-radius:50%;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+@media(max-width:820px){nav{display:none}.kicon{display:grid;margin-left:auto}}
 </style>
 <header><div class="wrap">
   <a class="logo" href="#top">Prabhleen<i>.</i></a>
-  <nav><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
-  <button class="btn kbtn" id="openK" aria-label="Open quick jump">Jump to <kbd>Ctrl K</kbd></button>
+  <nav><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Leadership</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <button class="kicon" id="openK2" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button><button class="btn kbtn" id="openK" aria-label="Open quick jump">Jump to <kbd>Ctrl K</kbd></button>
 </div></header>
 
 <style>
@@ -85,7 +86,7 @@ kbd{font:inherit;border:1px solid var(--line);border-radius:5px;padding:0 5px;ba
   <div>
     <div class="role-pill"><b>Gen AI Developer</b>who designs what she builds</div>
     <h1>Prabhleen <em>Kaur</em></h1>
-    <p class="lead">I build <b>AI products people actually enjoy using</b> - the LLM and RAG brains underneath, and the clean, beautiful interface on top. Every project here is <b>live and deployed</b>.</p>
+    <p class="lead">I build <b>AI products people actually enjoy using</b> - the LLM and RAG brains underneath, and the clean, beautiful interface on top. <b>Six of my apps are live</b>, so you can try them yourself.</p>
     <div class="cta"><a class="btn pri" href="#work">See my work</a><a class="btn" href="resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></div>
   </div>
   <div class="pic">
@@ -204,7 +205,7 @@ kbd{font:inherit;border:1px solid var(--line);border-radius:5px;padding:0 5px;ba
 @media(max-width:820px){.xp{grid-template-columns:1fr}}
 </style>
 <section id="experience"><div class="wrap xp">
-  <div><p class="kick">Experience</p><h2>Leading, not just <em>building.</em></h2></div>
+  <div><p class="kick">Leadership</p><h2>Leading, not just <em>building.</em></h2></div>
   <div id="roles"></div>
 </div></section>
 
@@ -353,10 +354,7 @@ $("csX").addEventListener("click",()=>cs.close());
 cs.addEventListener("click",e=>{if(e.target==cs)cs.close()});
 
 const R=[
-{t:"Committee Head",o:"Quality Assurance Committee · Aaruush, SRM",w:"2026",p:"Headed the Quality Assurance Committee of Aaruush, SRM's national-level techno-management fest."},
-{t:"Technology Job Simulation",o:"Deloitte · Forage",w:"Apr 2026",p:"Completed practical technology consulting tasks modelled on Deloitte's work."},
-{t:"GenAI Powered Data Analytics",o:"Tata · Forage",w:"Apr 2026",p:"Used generative AI tools for data analysis tasks in a simulated Tata engagement."},
-{t:"Software Engineering Job Simulation",o:"JPMorgan Chase · Forage",w:"Dec 2025",p:"Worked through software engineering tasks set in JPMorgan Chase's environment."}
+{t:"Committee Head",o:"Quality Assurance Committee · Aaruush, SRM",w:"2026",p:"Headed the Quality Assurance Committee of Aaruush, SRM's national-level techno-management fest."}
 ];
 $("roles").innerHTML=R.map(r=>`<div class="role"><h3>${r.t}</h3><span class="when">${r.w}</span><span class="org">${r.o}</span><p>${r.p}</p></div>`).join('');
 
@@ -383,12 +381,12 @@ loop();
 
 /* command palette */
 const kd=$("kd"),kq=$("kq"),kl=$("kl");
-const K=[["About","Section","#about"],["Work","Section","#work"],["Experience","Section","#experience"],["Skills","Section","#skills"],["Contact","Section","#contact"],...P.map(p=>[p.t,"Project","#p-"+p.id]),["Résumé","PDF","resume.pdf"]];
+const K=[["About","Section","#about"],["Work","Section","#work"],["Leadership","Section","#experience"],["Skills","Section","#skills"],["Contact","Section","#contact"],...P.map(p=>[p.t,"Project","#p-"+p.id]),["Résumé","PDF","resume.pdf"]];
 let ks=0,kf=K;
 function kr(){kf=K.filter(k=>k[0].toLowerCase().includes(kq.value.toLowerCase()));ks=Math.min(ks,Math.max(kf.length-1,0));kl.innerHTML=kf.map((k,i)=>`<li class="${i==ks?"sel":""}" data-i="${i}">${k[0]}<span>${k[1]}</span></li>`).join('')}
 function kgo(i){const k=kf[i];if(!k)return;kd.close();if(k[2].startsWith("#")){if(k[2].startsWith("#p-")){cur="all";fEl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.f=="all"));render()}document.querySelector(k[2])?.scrollIntoView({behavior:red?"auto":"smooth"})}else window.open(k[2],"_blank")}
 function kopen(){kq.value="";ks=0;kr();kd.showModal();kq.focus()}
-$("openK").addEventListener("click",kopen);
+$("openK").addEventListener("click",kopen);$("openK2").addEventListener("click",kopen);
 addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()=="k"){e.preventDefault();kd.open?kd.close():kopen()}});
 kq.addEventListener("input",()=>{ks=0;kr()});
 kq.addEventListener("keydown",e=>{if(e.key=="ArrowDown"){e.preventDefault();ks=Math.min(ks+1,kf.length-1);kr()}else if(e.key=="ArrowUp"){e.preventDefault();ks=Math.max(ks-1,0);kr()}else if(e.key=="Enter"){e.preventDefault();kgo(ks)}});
