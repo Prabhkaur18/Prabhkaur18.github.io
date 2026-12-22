@@ -407,7 +407,8 @@ $("copyMail").addEventListener("click",async()=>{try{await navigator.clipboard.w
 .s1,.s2,.s3{right:-18px!important;left:auto!important;--tx:100%}
 .s4,.s5,.s6{left:-18px!important;right:auto!important;--tx:-100%}
 .s1,.s4{top:25%!important}.s2,.s5{top:38%!important}.s3,.s6{top:51%!important}
-@media(max-width:1300px){.hero .wrap{grid-template-columns:1fr!important}.pic{max-width:340px!important;margin-top:64px}}
+@media(min-width:1011px) and (max-width:1300px){.hero .wrap{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)!important}.pic{left:-16px}.stk{font-size:11.5px!important;padding:4px 10px!important}.s1,.s2,.s3{right:-10px!important}.s4,.s5,.s6{left:-10px!important}}
+@media(max-width:1010px){.hero .wrap{grid-template-columns:1fr!important}.pic{max-width:340px!important;margin-top:64px}}
 @media(max-width:600px){.stk{--tx:0%;font-size:10.5px!important;padding:2px 8px!important;box-shadow:2px 2px 0 var(--ink)!important}.s1,.s2,.s3{right:-10px!important}.s4,.s5,.s6{left:-10px!important}}
 </style>
 </body>
